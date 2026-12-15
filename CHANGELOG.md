@@ -9,6 +9,13 @@
 * add alias chain selector ([8753bdd](https://github.com/cuongnbms/pi-model-fallback-alias/commit/8753bdd991a8e39b540d03013d94373461918384))
 * add model-alias-chain command ([6208a2a](https://github.com/cuongnbms/pi-model-fallback-alias/commit/6208a2a4016563e4b52f5d07e0a44970e3ce5296))
 
+## [0.2.1](https://github.com/unrelentingfox/pi-model-fallback-alias/compare/v0.2.0...v0.2.1) (2026-10-13)
+
+
+### Bug Fixes
+
+* share bound session state across extension copies in one process ([#30](https://github.com/unrelentingfox/pi-model-fallback-alias/issues/30)) ([f7e12b8](https://github.com/unrelentingfox/pi-model-fallback-alias/commit/f7e12b8c2f3631227d3664d34249cf70a9d559d2))
+
 ## [0.2.0](https://github.com/unrelentingfox/pi-model-fallback-alias/compare/v0.1.1...v0.2.0) (2026-09-15)
 
 
